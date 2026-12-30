@@ -28,6 +28,10 @@ Japanese language student at GAKKOHOJIN NANSEI GAKUEN SCI. TEC. COLLEGE NAHA, li
 - Learning Japanese and programming
 - Building small personal projects
 
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moslem-chraiti-461840457)
+
 ## GitHub Stats
 
 ![Moslem's GitHub stats](https://github-stats-extended.vercel.app/api?username=Chraiti&show_icons=true&theme=dark_github)
