@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Moslem 👋
 
-<!--
-**Chraiti/Chraiti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Japanese language student at GAKKOHOJIN NANSEI GAKUEN SCI. TEC. COLLEGE NAHA, living in Mihara, Hiroshima, Japan. Preparing for JLPT N5/N4 and interested in technology.
 
-Here are some ideas to get you started:
+## Education
+- GAKKOHOJIN NANSEI GAKUEN SCI. TEC. COLLEGE NAHA (Japanese language)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+- GitHub, Git
+- (to be added)
+
+## Activities
+- Learning Japanese and programming
+- Building small personal projects
